@@ -1,0 +1,40 @@
+# Fundamentos de segurança da informação
+
+
+## Vulnerabilidade
+
+Uma vulnerabilidade e uma falha em um sistema, aplicação ou processo que pode permitir comportamentos indesejados.
+
+## Ameaças
+
+uma ameaça apresenta algo que pode explorar uma vulnerabilidade.
+
+## Riscos
+
+Riso e uma combinação entre:
+
+- probabilidade
+- impacto.
+
+## Principios de segurança
+
+### Confidencialidade
+
+Garantir que apenas pessoas autorizadas tenham acesso.
+
+### Integridade
+
+Garantir que informaçoes não sejam alteradas indevidamente.
+
+### Disponibilidade
+
+Garantir que o sistema continue funcionando.
+
+## Boas praticas
+
+- manter sistemas atualizados;
+- utilizar autenticaçaoes fortes;
+- aplicar menor privilegio;
+- monitorar eventos;
+- realizar backups;
+- corrigir vulnerabilidades conhecidas.
